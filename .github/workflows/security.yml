@@ -48,7 +48,7 @@ jobs:
         # contents: read，SARIF 上传需要 security-events: write。注解模式下
         # 发现才会让步骤失败，上面 continue-on-error 的基线语义才成立。
         continue-on-error: true
-        uses: zizmorcore/zizmor-action@45d7276c9ca790aabd705e31ca99c6185c3e76dd # v0.8.1
+        uses: zizmorcore/zizmor-action@1b4550e929643b8b26a62303c6bd64814271a4f1 # v0.9.2
         with:
           advanced-security: false
           annotations: true
